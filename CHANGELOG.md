@@ -1,3 +1,18 @@
+# [2.0.0](https://github.com/CoCreateJS/speech-recognition/compare/v1.0.0...v2.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([06bfd77](https://github.com/CoCreateJS/speech-recognition/commit/06bfd77914f2672f24f1f40b717c64369aa861ee))
+
+
+### Bug Fixes
+
+* upgrade CoCreate dependencies to v2 ([b3aa9a1](https://github.com/CoCreateJS/speech-recognition/commit/b3aa9a1348d6f15c6836e510f0a047a0a48dfdab))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 # 1.0.0 (2026-11-02)
 
 
