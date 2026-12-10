@@ -1,3 +1,10 @@
+## [2.0.1](https://github.com/CoCreateJS/speech-recognition/compare/v2.0.0...v2.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([d4a09bf](https://github.com/CoCreateJS/speech-recognition/commit/d4a09bf25a3083ed53ff65f0b3dc21cb26a4019e))
+
 # [2.0.0](https://github.com/CoCreateJS/speech-recognition/compare/v1.0.0...v2.0.0) (2026-12-04)
 
 
