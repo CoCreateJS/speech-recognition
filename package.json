@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/speech-recognition",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Declarative speech-to-text for CoCreate using the browser SpeechRecognition API.",
   "keywords": [
     "speech-recognition",
