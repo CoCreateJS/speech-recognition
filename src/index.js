@@ -5,7 +5,7 @@
  */
 import observer from "@cocreate/observer";
 import actions from "@cocreate/actions";
-import { queryElements } from "@cocreate/utils";
+import { queryElement } from "@cocreate/utils";
 import "./index.css";
 
 const selector = "[speech-recognition-query], [speech-recognition]";
@@ -38,7 +38,7 @@ function setStatus(element, status) {
 function getTarget(element, explicitTarget) {
 	if (explicitTarget) return explicitTarget;
 	if (element?.hasAttribute("speech-recognition-query")) {
-		return queryElements({ element, prefix: "speech-recognition" })[0];
+		return queryElement({ element, prefix: "speech-recognition" });
 	}
 	if (element?.matches("input, textarea, [contenteditable='true'], [contenteditable='']"))
 		return element;
